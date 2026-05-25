@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_454d849c13ef93aa7c2b2bd350c59ae0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_454d849c13ef93aa7c2b2bd350c59ae0" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_454d849c13ef93aa7c2b2bd350c59ae0 = L.map(
+                "map_454d849c13ef93aa7c2b2bd350c59ae0",
+                {
+                    center: [20.5937, 78.9629],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0da4456083b84849a9236565eb96d9de = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0da4456083b84849a9236565eb96d9de.addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+            var marker_4c19149822f0944d95bf043b28cd2a59 = L.marker(
+                [17.385, 78.4867],
+                {
+}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_87cb4112fdcec921deedf87ea5f23b83 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_60ee6a2ff24bec704f78836f80338357 = $(`<div id="html_60ee6a2ff24bec704f78836f80338357" style="width: 100.0%; height: 100.0%;">Hyderabad - Sales: 50000</div>`)[0];
+                popup_87cb4112fdcec921deedf87ea5f23b83.setContent(html_60ee6a2ff24bec704f78836f80338357);
+            
+        
+
+        marker_4c19149822f0944d95bf043b28cd2a59.bindPopup(popup_87cb4112fdcec921deedf87ea5f23b83)
+        ;
+
+        
+    
+    
+            marker_4c19149822f0944d95bf043b28cd2a59.bindTooltip(
+                `<div>
+                     Hyderabad
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_87a685d0f48cfc9d317b2224e9a82722 = L.marker(
+                [12.9716, 77.5946],
+                {
+}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_1b36d47a100122d4bc7b3bdd9909bb82 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3c403f1207f118233c0ead29caf10330 = $(`<div id="html_3c403f1207f118233c0ead29caf10330" style="width: 100.0%; height: 100.0%;">Bangalore - Sales: 70000</div>`)[0];
+                popup_1b36d47a100122d4bc7b3bdd9909bb82.setContent(html_3c403f1207f118233c0ead29caf10330);
+            
+        
+
+        marker_87a685d0f48cfc9d317b2224e9a82722.bindPopup(popup_1b36d47a100122d4bc7b3bdd9909bb82)
+        ;
+
+        
+    
+    
+            marker_87a685d0f48cfc9d317b2224e9a82722.bindTooltip(
+                `<div>
+                     Bangalore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_96a731bc3c7f665ceb982f66718e88b0 = L.marker(
+                [13.0827, 80.2707],
+                {
+}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_598aa7e89e62ee1c711d631656bc01ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6dbf6748c4a2c2b4485d694249f9d3a6 = $(`<div id="html_6dbf6748c4a2c2b4485d694249f9d3a6" style="width: 100.0%; height: 100.0%;">Chennai - Sales: 45000</div>`)[0];
+                popup_598aa7e89e62ee1c711d631656bc01ee.setContent(html_6dbf6748c4a2c2b4485d694249f9d3a6);
+            
+        
+
+        marker_96a731bc3c7f665ceb982f66718e88b0.bindPopup(popup_598aa7e89e62ee1c711d631656bc01ee)
+        ;
+
+        
+    
+    
+            marker_96a731bc3c7f665ceb982f66718e88b0.bindTooltip(
+                `<div>
+                     Chennai
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_dc96a5059c66d9ebd304d5b5f5010be9 = L.marker(
+                [19.076, 72.8777],
+                {
+}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_52ed613c4cc83ea5e1f6d77313470060 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ad4ff5563a46d56df683d3bfff89e88 = $(`<div id="html_7ad4ff5563a46d56df683d3bfff89e88" style="width: 100.0%; height: 100.0%;">Mumbai - Sales: 90000</div>`)[0];
+                popup_52ed613c4cc83ea5e1f6d77313470060.setContent(html_7ad4ff5563a46d56df683d3bfff89e88);
+            
+        
+
+        marker_dc96a5059c66d9ebd304d5b5f5010be9.bindPopup(popup_52ed613c4cc83ea5e1f6d77313470060)
+        ;
+
+        
+    
+    
+            marker_dc96a5059c66d9ebd304d5b5f5010be9.bindTooltip(
+                `<div>
+                     Mumbai
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_384377ebb0311c7152620ca4cd0c0d84 = L.marker(
+                [18.5204, 73.8567],
+                {
+}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_b7921e7bda648b6e1bfb44e4390cbf8c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7daf1875c6f96b81e0b2cf85bfcb4cc4 = $(`<div id="html_7daf1875c6f96b81e0b2cf85bfcb4cc4" style="width: 100.0%; height: 100.0%;">Pune - Sales: 60000</div>`)[0];
+                popup_b7921e7bda648b6e1bfb44e4390cbf8c.setContent(html_7daf1875c6f96b81e0b2cf85bfcb4cc4);
+            
+        
+
+        marker_384377ebb0311c7152620ca4cd0c0d84.bindPopup(popup_b7921e7bda648b6e1bfb44e4390cbf8c)
+        ;
+
+        
+    
+    
+            marker_384377ebb0311c7152620ca4cd0c0d84.bindTooltip(
+                `<div>
+                     Pune
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_78c711f97b9505ea4f7a237725366dca = L.marker(
+                [28.7041, 77.1025],
+                {
+}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_878459b1fd99519d273651f4d696a1fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41b15503e074597a648857724ac60cd7 = $(`<div id="html_41b15503e074597a648857724ac60cd7" style="width: 100.0%; height: 100.0%;">Delhi - Sales: 85000</div>`)[0];
+                popup_878459b1fd99519d273651f4d696a1fe.setContent(html_41b15503e074597a648857724ac60cd7);
+            
+        
+
+        marker_78c711f97b9505ea4f7a237725366dca.bindPopup(popup_878459b1fd99519d273651f4d696a1fe)
+        ;
+
+        
+    
+    
+            marker_78c711f97b9505ea4f7a237725366dca.bindTooltip(
+                `<div>
+                     Delhi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_052f45b1e1f8b6b12932c65fb78db39b = L.marker(
+                [17.6868, 83.2185],
+                {
+}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_06de0f200e3f62a73340062014ccedaa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f969afd186e8ca44c1f02f4ddb97a454 = $(`<div id="html_f969afd186e8ca44c1f02f4ddb97a454" style="width: 100.0%; height: 100.0%;">Visakhapatnam - Sales: 40000</div>`)[0];
+                popup_06de0f200e3f62a73340062014ccedaa.setContent(html_f969afd186e8ca44c1f02f4ddb97a454);
+            
+        
+
+        marker_052f45b1e1f8b6b12932c65fb78db39b.bindPopup(popup_06de0f200e3f62a73340062014ccedaa)
+        ;
+
+        
+    
+    
+            marker_052f45b1e1f8b6b12932c65fb78db39b.bindTooltip(
+                `<div>
+                     Visakhapatnam
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_fa3ebe41dd0fe43791ae941d39e45915 = L.marker(
+                [16.5062, 80.648],
+                {
+}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_8d18389ae8b9d07d7ea1849f3922f199 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ef8fbe85356fb17b123080e53800549e = $(`<div id="html_ef8fbe85356fb17b123080e53800549e" style="width: 100.0%; height: 100.0%;">Vijayawada - Sales: 55000</div>`)[0];
+                popup_8d18389ae8b9d07d7ea1849f3922f199.setContent(html_ef8fbe85356fb17b123080e53800549e);
+            
+        
+
+        marker_fa3ebe41dd0fe43791ae941d39e45915.bindPopup(popup_8d18389ae8b9d07d7ea1849f3922f199)
+        ;
+
+        
+    
+    
+            marker_fa3ebe41dd0fe43791ae941d39e45915.bindTooltip(
+                `<div>
+                     Vijayawada
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e85c66de54a4d3773c96c2af4f907f9b = L.marker(
+                [22.5726, 88.3639],
+                {
+}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_2fd8cdfd5aa55523e94d4224f64f0335 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a62c73e5410c8fca8b98ef0646940e5 = $(`<div id="html_4a62c73e5410c8fca8b98ef0646940e5" style="width: 100.0%; height: 100.0%;">Kolkata - Sales: 30000</div>`)[0];
+                popup_2fd8cdfd5aa55523e94d4224f64f0335.setContent(html_4a62c73e5410c8fca8b98ef0646940e5);
+            
+        
+
+        marker_e85c66de54a4d3773c96c2af4f907f9b.bindPopup(popup_2fd8cdfd5aa55523e94d4224f64f0335)
+        ;
+
+        
+    
+    
+            marker_e85c66de54a4d3773c96c2af4f907f9b.bindTooltip(
+                `<div>
+                     Kolkata
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5ba6b5d20a4d8328f3dad2be45708669 = L.marker(
+                [23.0225, 72.5714],
+                {
+}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_8cc074c992cee0446d562af5fdb745f6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_debda04b023ebd5d2fd1689fcda1e4d0 = $(`<div id="html_debda04b023ebd5d2fd1689fcda1e4d0" style="width: 100.0%; height: 100.0%;">Ahmedabad - Sales: 65000</div>`)[0];
+                popup_8cc074c992cee0446d562af5fdb745f6.setContent(html_debda04b023ebd5d2fd1689fcda1e4d0);
+            
+        
+
+        marker_5ba6b5d20a4d8328f3dad2be45708669.bindPopup(popup_8cc074c992cee0446d562af5fdb745f6)
+        ;
+
+        
+    
+    
+            marker_5ba6b5d20a4d8328f3dad2be45708669.bindTooltip(
+                `<div>
+                     Ahmedabad
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_69b4d25f95f468656b6df76222c05d0f = L.circleMarker(
+                [18.5204, 73.8567],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_4a9054de86403b029970a5b790c04a33 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_acfa49fb5133283098fbbff6cd267465 = $(`<div id="html_acfa49fb5133283098fbbff6cd267465" style="width: 100.0%; height: 100.0%;">Expansion Area: Pune</div>`)[0];
+                popup_4a9054de86403b029970a5b790c04a33.setContent(html_acfa49fb5133283098fbbff6cd267465);
+            
+        
+
+        circle_marker_69b4d25f95f468656b6df76222c05d0f.bindPopup(popup_4a9054de86403b029970a5b790c04a33)
+        ;
+
+        
+    
+    
+            var circle_marker_e9b0d468704bb18156676128c0d99a2c = L.circleMarker(
+                [16.5062, 80.648],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_e5be2c111da4a73d1e8ef9554c6d93dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_782531a92d4a7a725d9e089b8268d6d5 = $(`<div id="html_782531a92d4a7a725d9e089b8268d6d5" style="width: 100.0%; height: 100.0%;">Expansion Area: Vijayawada</div>`)[0];
+                popup_e5be2c111da4a73d1e8ef9554c6d93dc.setContent(html_782531a92d4a7a725d9e089b8268d6d5);
+            
+        
+
+        circle_marker_e9b0d468704bb18156676128c0d99a2c.bindPopup(popup_e5be2c111da4a73d1e8ef9554c6d93dc)
+        ;
+
+        
+    
+    
+            var circle_marker_a7c890722154b7e45c6882de706b8279 = L.circleMarker(
+                [23.0225, 72.5714],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_454d849c13ef93aa7c2b2bd350c59ae0);
+        
+    
+        var popup_234afdb6bd914913d2bdd217e26153ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4ffd4a21371622cd60153e30620087f6 = $(`<div id="html_4ffd4a21371622cd60153e30620087f6" style="width: 100.0%; height: 100.0%;">Expansion Area: Ahmedabad</div>`)[0];
+                popup_234afdb6bd914913d2bdd217e26153ba.setContent(html_4ffd4a21371622cd60153e30620087f6);
+            
+        
+
+        circle_marker_a7c890722154b7e45c6882de706b8279.bindPopup(popup_234afdb6bd914913d2bdd217e26153ba)
+        ;
+
+        
+    
+</script>
+</html>
